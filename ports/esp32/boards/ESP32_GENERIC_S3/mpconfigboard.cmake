@@ -27,3 +27,5 @@ if(MICROPY_BOARD_VARIANT STREQUAL "FLASH_4M")
         boards/ESP32_GENERIC_S3/sdkconfig.flash_4m
     )
 endif()
+set(MICROPY_PY_MACHINE_I2C_TARGET 0)
+
